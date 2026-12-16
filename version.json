@@ -1,5 +1,5 @@
 {
-  "version": "1.2.3",
-  "releaseNotes": "• Muse Forge v1.2.3 Studio & Engine Release\n• Full D:\\ Drive Runtime, Cache & Output Isolation (Zero C:\\ Temp Bloat)\n• Updated Desktop Studio, Admin Portal & Standalone Website to v1.2.3\n• Security Hardening, SHA-256 Integrity & Auto-Updater Improvements",
-  "downloadUrl": "https://github.com/hammadyaqoob/OmniFlow/releases/download/1.2.3/OmniFlow_Setup_v1.2.3.exe"
+  "version": "1.2.4",
+  "releaseNotes": "• Muse Forge v1.2.4 Stability & Client Recovery Update\n• Fixed lightbox video mounting on slow networks (75s loading grace + auto filmstrip reselection + CDN fallback)\n• Increased Chrome CDP protocolTimeout (180s) for multi-worker parallel stability\n• Fixed FFmpeg smart stitch timebases (settb/asettb) & cleaned Admin telemetry reporting",
+  "downloadUrl": "https://github.com/hammadyaqoob/OmniFlow/releases/download/1.2.4/OmniFlow_Setup_v1.2.4.exe"
 }
